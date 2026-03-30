@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الفيديو التوعوي - وقفة | Waqfa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+      <li><a href="concept.html"><i class="fas fa-lightbulb"></i> الفكرة</a></li>
+      <li><a href="image-simulation.html"><i class="fas fa-image"></i> محاكاة الصورة</a></li>
+      <li><a href="video-simulation.html"><i class="fas fa-video"></i> الفيديو التوعوي</a></li>
+      <li><a href="interaction.html"><i class="fas fa-comments"></i> التفاعل</a></li>
+      <li><a href="impact.html"><i class="fas fa-chart-line"></i> الأثر</a></li>
+      <li><a href="experience.html"><i class="fas fa-star"></i> التجارب</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo">وقفة | Waqfa</div>
+    <p class="tagline">ثلاث ثوانِ تفكير… تحميك وتحمي غيرك</p>
+  </header>
+
+  <div class="container">
+    <section style="text-align: center;">
+      <h1><i class="fas fa-film" style="margin-left: 0.5rem; color: var(--accent);"></i> الفيديو التوعوي</h1>
+      <p style="font-size: 1.2rem;">
+        شاهد قصة حقيقية عن فتاة تكتشف أهمية الوقفة قبل النشر
+      </p>
+    </section>
+
+    <section class="video-section">
+      <div class="video-wrapper">
+        <div class="video-placeholder" id="videoPlaceholder">
+          <div class="play-icon" id="playIcon"><i class="fas fa-play" style="color: var(--accent); font-size: 2.5rem;"></i></div>
+        </div>
+        <video id="mainVideo" style="width: 100%; display: none;" controls>
+          <source src="waqfa-demo.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو
+        </video>
+      </div>
+
+      <div class="video-description">
+        <div class="video-title"><i class="fas fa-check-circle" style="color: var(--accent); margin-left: 0.3rem;"></i> "وقفة صغيرة… تمنع أثر كبير"</div>
+        <div class="video-duration"><i class="fas fa-clock" style="color: var(--accent); margin-left: 0.3rem;"></i> 25 ثانية</div>
+        <p style="margin: 1.5rem 0;">
+          في هذا الفيديو، نرى قصة فتاة تحاول نشر تعليق غاضب، لكن نظام الوقفة يتدخل ليمنحها 3 ثواني للتفكير. خلال هذه الثواني، تدرك أن التعليق قد يؤذي شخصاً آخر، فتختار المسؤولية بدلاً من الانجراف الانفعالي.
+        </p>
+        <p>
+          هذا الفيديو يوضح كيف أن قرار بسيط قد يغير مسار الأحداث ويحمي الجميع.
+        </p>
+      </div>
+    </section>
+
+    <section style="display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap;">
+      <div style="flex: 1; min-width: 250px;">
+        <h2><i class="fas fa-star" style="color: #10b981; margin-left: 0.5rem;"></i> ما يحتويه الفيديو</h2>
+        <div class="features-list">
+          <div class="feature-item">
+            <h3><i class="fas fa-user" style="color: var(--accent); margin-left: 0.3rem;"></i> شخصية حقيقية</h3>
+            <p>فتاة عادية تواجه موقفاً يومياً على وسائل التواصل</p>
+          </div>
+          <div class="feature-item">
+            <h3><i class="fas fa-hourglass-half" style="color: var(--accent); margin-left: 0.3rem;"></i> عداد مرئي</h3>
+            <p>المؤقت ثلاث ثواني يظهر بوضوح على الشاشة</p>
+          </div>
+          <div class="feature-item">
+            <h3><i class="fas fa-megaphone" style="color: var(--accent); margin-left: 0.3rem;"></i> رسالة توعوية</h3>
+            <p>تظهر نصوص تحفيزية أثناء العد التنازلي</p>
+          </div>
+          <div class="feature-item">
+            <h3><i class="fas fa-film" style="color: var(--accent); margin-left: 0.3rem;"></i> عملي وجذاب</h3>
+            <p>قصة واقعية تعكس تجارب الجميع في الإنترنت</p>
+          </div>
+          <div class="feature-item">
+            <h3><i class="fas fa-lightbulb" style="color: var(--accent); margin-left: 0.3rem;"></i> حل فوري</h3>
+            <p>يظهر كيف أن الانتظار يؤدي لاتخاذ قرار أفضل</p>
+          </div>
+          <div class="feature-item">
+            <h3><i class="fas fa-heart" style="color: #10b981; margin-left: 0.3rem;"></i> رسالة أمل</h3>
+            <p>يوضح أننا جميعاً قادرون على اتخاذ خيارات حكيمة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: rgba(34, 197, 94, 0.1); border: 2px solid var(--success);">
+      <h2 style="color: var(--success);"><i class="fas fa-film" style="margin-left: 0.5rem; color: var(--accent);"></i> محتوى الفيديو بالتفاصيل</h2>
+      <div style="margin: 2rem 0;">
+        <h3 style="color: var(--accent); margin: 1.5rem 0;">المشهد 1: البداية</h3>
+        <p>
+          فتاة تجلس على سريرها، هاتفها في يدها. تقرأ منشور على وسائل التواصل اجتماعي أثارها غضباً أو استفزازها. تبدأ في كتابة تعليق حاد وغاضب بسرعة.
+        </p>
+
+        <h3 style="color: var(--accent); margin: 1.5rem 0;">المشهد 2: الوقفة</h3>
+        <p>
+          تضغط الفتاة على زر "النشر" - لكن فجأة، الشاشة تتجمد! يظهر عداد = 3 ثواني مع رسالة: "[وقفة] - قل لنا..."
+        </p>
+
+        <h3 style="color: var(--accent); margin: 1.5rem 0;">المشهد 3: الأسئلة</h3>
+        <p>
+          أثناء العد التنازلي:<br>
+          [وقت] <strong>3</strong>: [?سؤال] "هل هذا صحيح؟"<br>
+          [وقت] <strong>2</strong>: "[تحذير] هل قد يؤذي أحدًاً؟"<br>
+          [وقت] <strong>1</strong>: "[تفكير] هل يعكس قيمك؟"
+        </p>
+
+        <h3 style="color: var(--accent); margin: 1.5rem 0;">المشهد 4: القرار</h3>
+        <p>
+          عندما ينتهي العداد، وجه الفتاة يتغير. تدرك أن التعليق قد يؤذي شخصاً. تختار حذف التعليق الغاضب وتكتب بدلاً منه رسالة حكيمة واحترافية. تنشر الرسالة الجديدة بثقة.
+        </p>
+
+        <h3 style="color: var(--accent); margin: 1.5rem 0;">المشهد 5: النتيجة</h3>
+        <p>
+          التعليقات الإيجابية تأتي على تعليقها الجديد. الناس يقدرون أسلوبها الحكيم. تبتسم الفتاة شاعرة برضا عن نفسها. النص النهائي يظهر: <strong>"وقفة صغيرة... تمنع أثر كبير"</strong>
+        </p>
+      </div>
+    </section>
+
+    <section style="text-align: center; padding: 3rem; background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(34, 197, 94, 0.2) 100%); border-radius: 20px; border: 2px solid var(--accent);">
+      <h2><i class="fas fa-star" style="color: var(--accent); margin-left: 0.5rem;"></i> جاهز لتطبيق الفكرة؟</h2>
+      <p style="font-size: 1.2rem; margin: 1.5rem 0;">
+        تعلم كيف تستخدم نظام الوقفة في حياتك اليومية
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <button class="btn-primary interactive-element" data-action="navigate" data-url="interaction.html"><i class="fas fa-gamepad" style="margin-left: 0.3rem;"></i> جرب الآن</button>
+        <button class="btn-secondary interactive-element" data-action="navigate" data-url="impact.html"><i class="fas fa-chart-line" style="margin-left: 0.3rem;"></i> اعرف الأثر</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 وقفة | Waqfa</p>
+    <p>ثلاث ثواني تفكير… تحميك وتحمي غيرك</p>
+  </footer>
+
+  <script src="notifications.js"></script>
+  <script src="waqfa-timer.js"></script>
+  <script src="interactions.js"></script>
+  <script src="main.js"></script>
+
+  <script>
+    const videoPlaceholder = document.getElementById('videoPlaceholder');
+    const playIcon = document.getElementById('playIcon');
+    const mainVideo = document.getElementById('mainVideo');
+
+    playIcon.addEventListener('click', (e) => {
+      e.stopPropagation();
+      
+      waqfaTimer.messages = {
+        3: '[فيديو] جاري تحضير الفيديو...',
+        2: '[تحذير] تحذير: محتوى قد يحرك المشاعر',
+        1: '[نصيحة] اقرأ القصة الكاملة',
+      };
+
+      waqfaTimer.onComplete = () => {
+        videoPlaceholder.style.display = 'none';
+        mainVideo.style.display = 'block';
+        mainVideo.play();
+      };
+
+      waqfaTimer.start();
+    });
+
+    mainVideo.addEventListener('error', () => {
+      interactionManager.showAlert(
+        '[فيديو] يمكنك إضافة فيديوك الخاص باسم "waqfa-demo.mp4" في نفس المجلد',
+        'info'
+      );
+    });
+  </script>
+</body>
+</html>

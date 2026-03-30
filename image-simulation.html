@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محاكاة الصورة - وقفة | Waqfa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+      <li><a href="concept.html"><i class="fas fa-lightbulb"></i> الفكرة</a></li>
+      <li><a href="image-simulation.html"><i class="fas fa-image"></i> محاكاة الصورة</a></li>
+      <li><a href="video-simulation.html"><i class="fas fa-video"></i> الفيديو التوعوي</a></li>
+      <li><a href="interaction.html"><i class="fas fa-comments"></i> التفاعل</a></li>
+      <li><a href="impact.html"><i class="fas fa-chart-line"></i> الأثر</a></li>
+      <li><a href="experience.html"><i class="fas fa-star"></i> التجارب</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo">وقفة | Waqfa</div>
+    <p class="tagline">ثلاث ثوانِ تفكير… تحميك وتحمي غيرك</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h1><i class="fas fa-image" style="margin-left: 0.5rem; color: var(--accent);"></i> محاكاة النشر</h1>
+      <p style="font-size: 1.2rem; margin: 1rem 0;">
+        جرب الآن كيف يبدو النشر مع نظام الوقفة. ستشعر بالفرق!
+      </p>
+    </section>
+
+    <section class="simulation-container" style="background: transparent; border: none;">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div>
+            <div style="font-weight: 600; margin-bottom: 0.5rem;"><i class="fas fa-user" style="margin-right: 0.3rem; color: var(--accent);"></i> حسابك</div>
+            <div style="font-size: 0.8rem; color: #666; margin-bottom: 1rem;">@yourprofile</div>
+            
+            <div class="post-content">
+              <i class="fas fa-pen" style="margin-right: 0.2rem; color: var(--accent);"></i> هذا تعليق سريع على منشور ما...
+              قد يكون غاضباً أو متسرعاً دون تفكير.
+            </div>
+
+            <div style="display: flex; gap: 0.5rem; margin: 1rem 0; font-size: 0.8rem;">
+              <span><i class="fas fa-heart" style="color: #e74c3c; margin-right: 0.2rem;"></i> 0</span>
+              <span><i class="fas fa-comment" style="color: var(--accent); margin-right: 0.2rem;"></i> 0</span>
+              <span><i class="fas fa-share" style="color: var(--accent); margin-right: 0.2rem;"></i> 0</span>
+            </div>
+          </div>
+
+          <button class="publish-button" id="publishBtn">
+            <i class="fas fa-share-alt" style="margin-right: 0.3rem;"></i>
+            نشر الآن
+          </button>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <div class="instruction-step">
+          <h3><i class="fas fa-play-circle" style="color: var(--accent); margin-right: 0.3rem;"></i> الخطوة 1</h3>
+          <p>انقر على زر "نشر الآن" في الهاتف</p>
+        </div>
+        <div class="instruction-step">
+          <h3><i class="fas fa-hourglass-half" style="color: var(--accent); margin-right: 0.3rem;"></i> الخطوة 2</h3>
+          <p>ستظهر وقفة 3 ثواني مع أسئلة مهمة</p>
+        </div>
+        <div class="instruction-step">
+          <h3><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 0.3rem;"></i> الخطوة 3</h3>
+          <p>بعد المؤقت اختر: هل ستنشر أم تعدل؟</p>
+        </div>
+        <div class="instruction-step">
+          <h3><i class="fas fa-star" style="color: var(--accent); margin-right: 0.3rem;"></i> الفائدة</h3>
+          <p>تحكم أفضل في محتواك وسلوكك الرقمي</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="result-message" id="resultMessage">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">
+        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+      </div>
+      <h2>رائع!</h2>
+      <p style="font-size: 1.2rem; margin: 1rem 0;">
+        لقد أخذت وقتك للتفكير قبل النشر. هذا هو جوهر وقفة!
+      </p>
+      <p>
+        بدلاً من النشر السريع غير المسؤول، أنت الآن تتخذ قراراً واعياً يعكس قيمك الحقيقية.
+      </p>
+    </div>
+
+    <div class="confirmation-modal" id="confirmationModal">
+      <h2><i class="fas fa-question-circle" style="color: var(--accent); margin-right: 0.5rem;"></i> هل أنت متأكد من نشر هذا؟</h2>
+      <p style="margin: 1.5rem 0; color: var(--text-dark);">
+        خذ وقتك في التفكير. اختيارك يعكس شخصيتك.
+      </p>
+      <div>
+        <button style="background: linear-gradient(135deg, #22c55e 0%, var(--accent) 100%); color: white;" id="confirmYesBtn">
+          <i class="fas fa-check" style="margin-right: 0.3rem;"></i>
+          نعم، انشر
+        </button>
+        <button style="background: rgba(239, 68, 68, 0.2); color: #ef4444; border: 2px solid #ef4444;" id="confirmNoBtn">
+          <i class="fas fa-times" style="margin-right: 0.3rem;"></i>
+          لا، أعدل؋
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 وقفة | Waqfa</p>
+    <p>ثلاث ثواني تفكير… تحميك وتحمي غيرك</p>
+  </footer>
+
+  <script src="notifications.js"></script>
+  <script src="waqfa-timer.js"></script>
+  <script src="interactions.js"></script>
+  <script src="main.js"></script>
+  
+  <script>
+    const publishBtn = document.getElementById('publishBtn');
+    const resultMessage = document.getElementById('resultMessage');
+    const confirmationModal = document.getElementById('confirmationModal');
+
+    publishBtn.addEventListener('click', () => {
+      waqfaTimer.onComplete = () => {
+        confirmationModal.classList.add('show');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('confirmYesBtn').addEventListener('click', () => {
+      confirmationModal.classList.remove('show');
+      resultMessage.classList.add('show');
+      publishBtn.disabled = true;
+      publishBtn.style.opacity = '0.5';
+      publishBtn.textContent = '✓ تم النشر';
+    });
+
+    document.getElementById('confirmNoBtn').addEventListener('click', () => {
+      confirmationModal.classList.remove('show');
+      interactionManager.showAlert('<i class=\"fas fa-plus-circle\" style=\"color: #047857;\"></i> عاد المحتوى للتعديل - قرار حكيم!', 'info');
+    });
+  </script>
+</body>
+</html>

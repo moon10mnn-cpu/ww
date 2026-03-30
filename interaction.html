@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التفاعل - وقفة | Waqfa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+      <li><a href="concept.html"><i class="fas fa-lightbulb"></i> الفكرة</a></li>
+      <li><a href="image-simulation.html"><i class="fas fa-image"></i> محاكاة الصورة</a></li>
+      <li><a href="video-simulation.html"><i class="fas fa-video"></i> الفيديو التوعوي</a></li>
+      <li><a href="interaction.html"><i class="fas fa-comments"></i> التفاعل</a></li>
+      <li><a href="impact.html"><i class="fas fa-chart-line"></i> الأثر</a></li>
+      <li><a href="experience.html"><i class="fas fa-star"></i> التجارب</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo">وقفة | Waqfa</div>
+    <p class="tagline">ثلاث ثوانِ تفكير… تحميك وتحمي غيرك</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h1><i class="fas fa-play-circle" style="margin-left: 0.5rem; color: var(--accent);"></i> صفحة التفاعل</h1>
+      <p style="font-size: 1.2rem;">
+        جرب التفاعل مع المختلف الإجراءات الشائعة على وسائل التواصل. كل إجراء سيوضح لك أهمية التوقف والتفكير قبل التصرف.
+      </p>
+    </section>
+
+    <section class="demo-content">
+      <h3><i class="fas fa-code" style="color: var(--accent); margin-left: 0.3rem;"></i> محتوى تمثيلي</h3>
+      <p>
+        هذا محتوى محمي بموجب قوانين الملكية الفكرية ونظام وقفة | Waqfa
+      </p>
+      <p style="font-size: 0.9rem; opacity: 0.8;">
+        "أفكار وكلمات قد تحدث فرقاً في حياة الناس. فكر قبل أن تشارك، وفكر قبل أن تحكم."
+      </p>
+    </section>
+
+    <section style="display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 2rem;">
+      <div style="flex: 1; min-width: 250px;">
+        <h2><i class="fas fa-mouse" style="color: var(--accent); margin-left: 0.5rem;"></i> التفاعلات المتاحة</h2>
+      </div>
+      <div style="flex: 1; min-width: 200px; position: relative; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.15);">
+        <img src="التفاعل والمشاركة الامنة.jpg" alt="التفاعل والمشاركة الآمنة" style="width: 100%; height: auto; display: block; opacity: 0.85; border-radius: 15px;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(4, 120, 87, 0.15) 100%); border-radius: 15px; pointer-events: none;"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="interaction-grid">
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-share-alt" style="font-size: 2rem; color: var(--accent);"></i></div>
+          <h3>مشاركة المحتوى</h3>
+          <p>عند الضغط على مشاركة المحتوى، ستظهر وقفة لتسأل: هل تريد حقاً نشر هذا؟</p>
+          <button class="interaction-button btn-share" id="shareBtn">
+            <i class="fas fa-share-alt" style="color: #10b981; margin-left: 0.3rem;"></i> مشاركة الآن
+          </button>
+        </div>
+
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-copy" style="font-size: 2rem; color: var(--accent);"></i></div>
+          <h3>نسخ المحتوى</h3>
+          <p>محاولة نسخ المحتوى ستطلق نظام الحماية والوقفة للتنبيه</p>
+          <button class="interaction-button btn-copy" id="copyBtn">
+            <i class="fas fa-copy" style="color: var(--accent); margin-left: 0.3rem;"></i> نسخ المحتوى
+          </button>
+        </div>
+
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-download" style="font-size: 2rem; color: var(--accent);"></i></div>
+          <h3>تحميل المحتوى</h3>
+          <p>كل محاولة تحميل تتطلب التفكير في الغرض والمسؤولية</p>
+          <button class="interaction-button btn-protect" id="downloadBtn">
+            <i class="fas fa-download" style="margin-left: 0.3rem;"></i> تحميل
+          </button>
+        </div>
+
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-flag" style="font-size: 2rem; color: #e74c3c;"></i></div>
+          <h3>الإبلاغ عن محتوى</h3>
+          <p>التبليغ عن محتوى يتطلب تفكيراً هادئاً وحقائق صحيحة</p>
+          <button class="interaction-button btn-share" id="reportBtn">
+            <i class="fas fa-flag" style="margin-left: 0.3rem;"></i> إبلاغ
+          </button>
+        </div>
+
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-comment" style="font-size: 2rem; color: #047857;"></i></div>
+          <h3>التعليق</h3>
+          <p>قبل أن تضيف تعليقك، قِفْ واسأل نفسك الأسئلة الثلاث</p>
+          <button class="interaction-button btn-copy" id="commentBtn">
+            <i class="fas fa-comment" style="margin-left: 0.3rem;"></i> اكتب تعليق
+          </button>
+        </div>
+
+        <div class="interaction-card">
+          <div class="interaction-icon"><i class="fas fa-thumbs-up" style="font-size: 2rem; color: #047857;"></i></div>
+          <h3>إضافة رد فعل</h3>
+          <p>حتى الضغط على زر يستحق لحظة من التفكير</p>
+          <button class="interaction-button btn-protect" id="reactBtn">
+            <i class="fas fa-thumbs-up" style="margin-left: 0.3rem;"></i> أضف رد فعل
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: rgba(16, 185, 129, 0.1); border-left: 4px solid #10b981; border-radius: 10px; padding: 2rem;">
+      <h2 style="color: #047857;"><i class="fas fa-star" style="color: var(--accent); margin-left: 0.5rem;"></i> نصائح للسلوك الرقمي الحكيم</h2>
+      <ul style="padding-right: 2rem; margin: 1.5rem 0;">
+        <li><i class="fas fa-pause" style="color: #e74c3c; margin-left: 0.3rem;"></i> توقف قبل كل تفاعل مهم</li>
+        <li><i class="fas fa-smile" style="color: #047857; margin-left: 0.3rem;"></i> اسأل نفسك الأسئلة الثلاث دائماً</li>
+        <li><i class="fas fa-quote-left" style="color: #047857; margin-left: 0.3rem;"></i> تذكر أن كلماتك تبقى للأبد</li>
+        <li><i class="fas fa-users" style="color: #047857; margin-left: 0.3rem;"></i> فكر في الآخرين قبل التصرف</li>
+        <li><i class="fas fa-file" style="color: #047857; margin-left: 0.3rem;"></i> كن شجاعاً في اختيار الخير</li>
+        <li><i class="fas fa-heart" style="color: #10b981; margin-left: 0.3rem;"></i> كن القدوة التي تريد أن تراه</li>
+      </ul>
+    </section>
+
+    <section style="text-align: center; padding: 3rem; background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(34, 197, 94, 0.2) 100%); border-radius: 20px; border: 2px solid var(--accent);">
+      <h2><i class="fas fa-heart" style="color: var(--accent); margin-left: 0.5rem;"></i> هل تريد معرفة الأثر الحقيقي؟</h2>
+      <p style="font-size: 1.2rem; margin: 1.5rem 0;">
+        شاهد كيف يمكن لنظام الوقفة أن يغير المجتمع بأكمله
+      </p>
+      <button class="btn-primary interactive-element" data-action="navigate" data-url="impact.html" style="font-size: 1.1rem; padding: 15px 40px;"><i class="fas fa-chart-bar" style="margin-left: 0.3rem;"></i> اعرف الأثر</button>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 وقفة | Waqfa</p>
+    <p>كل تفاعل يستحق لحظة تفكير</p>
+  </footer>
+
+  <script src="notifications.js"></script>
+  <script src="waqfa-timer.js"></script>
+  <script src="interactions.js"></script>
+  <script src="main.js"></script>
+
+  <script>
+    let actionCount = 0;
+    let totalTime = 0;
+
+    function updateStats() {
+      actionCount++;
+      totalTime += 3;
+      document.getElementById('actionCounter').textContent = actionCount;
+      document.getElementById('totalTimeCounter').textContent = totalTime + ' ثانية';
+    }
+
+    document.getElementById('shareBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '📤 هل تريد حقاً المشاركة؟',
+        2: '🌐 سيراها مئات الافراد',
+        1: '[التفكير] فكر في العواقب',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('[✓] تم مشاركة المحتوى بوعي وحكمة!', 'success');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '[تحذير] محتوى محمي!',
+        2: '[قفل] احترم الملكية الفكرية',
+        1: '[كتابة] أضف قيمتك الخاصة',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('[*] المحتوى محمي. يمكنك مشاركة الفكرة مع ذكر المصدر! برازه مرجعية', 'warning');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('downloadBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '[تحميل] هل تريد التحميل؟',
+        2: '🙋 ما الغرض منه؟',
+        1: '📚 شارك المعرفة بشكل صحيح',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('✓ تم مراجعة الطلب. استخدم المحتوى بحكمة! [البيانات]', 'success');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('reportBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '🚩 هل المحتوى فعلاً مخالف؟',
+        2: '🔍 تأكد من المعلومات',
+        1: '[عادل] لا تبلّغ من انفعال',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('[OK] تم إرسال البلاغ للفريق المختص. شكراً لمساهمتك!', 'success');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('commentBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '[رسالة] هل تعليقك ضروري؟',
+        2: '[رأي] هل سيفيد الآخرين؟',
+        1: '[هدف] اكتبه بأدب',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('[*] جاهز! اكتب تعليقك بوعي واحترافية [rيسالة]', 'info');
+      };
+      waqfaTimer.start();
+    });
+
+    document.getElementById('reactBtn').addEventListener('click', () => {
+      waqfaTimer.messages = {
+        3: '[رد فعل] هل هذا ردك الحقيقي؟',
+        2: '[رأي] أم أنت تتابع الآخرين؟',
+        1: '[قيمة] أضف قيمتك',
+      };
+
+      waqfaTimer.onComplete = () => {
+        updateStats();
+        interactionManager.showAlert('[^ض] تم إضافة رد فعل صادق ومسؤول! [نجم]', 'success');
+      };
+      waqfaTimer.start();
+    });
+  </script>
+</body>
+</html>
